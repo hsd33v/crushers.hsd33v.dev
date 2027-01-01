@@ -1,5 +1,7 @@
 node_modules/
 .DS_Store
 *.md
+!README.md
+!README.es.md
 deploy.env
 *.sql
