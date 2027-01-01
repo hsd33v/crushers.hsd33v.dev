@@ -6,7 +6,7 @@ Custom WooCommerce theme for a downhill bike store, with a scroll-driven 3D view
 
 **Live:** [crushers.hsd33v.dev](https://crushers.hsd33v.dev)
 
-![Crushers](https://hsd33v.dev/assets/img/compartir/crushers.jpg)
+![3D bike viewer](https://hsd33v.dev/assets/img/proyectos/crushers-bici3d-1440.webp)
 
 ## Stack
 
