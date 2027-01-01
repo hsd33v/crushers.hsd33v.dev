@@ -1,0 +1,6 @@
+/* Menús */
+.menu { @apply flex p-2; }
+.menu-item { @apply  px-2 text-[#FF5C00] hover:text-[#fcff6c]; }
+.crushers-nav .menu-item { @apply p-0; }
+.crushers-nav a { @apply px-5 inline-flex; }
+.sidebar-shop { @apply font-medium text-zinc-900; }

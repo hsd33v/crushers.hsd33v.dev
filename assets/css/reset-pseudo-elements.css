@@ -1,0 +1,18 @@
+/* Clearfix de WooCommerce que cuenta como hijo en flex y grid */
+.woocommerce::before,
+.woocommerce::after,
+ul.products::before,
+ul.products::after,
+form.cart::before,
+form.cart::after,
+ul.tabs.wc-tabs::before,
+ul.tabs.wc-tabs::after {
+  content: none !important;
+  display: none !important;
+}
+
+.woocommerce-info::before {
+  content: "\26A0" !important;
+  display: inline !important;
+  margin-right: 10px;
+}

@@ -1,0 +1,142 @@
+  /* ---- Cinta de texto ---- */
+.marquee {
+
+  width: 100%;
+	display: flex ;
+	overflow: hidden ;
+	white-space: nowrap ;
+
+}
+.marquee__item {
+
+  font-size: clamp(3rem, 2.529rem + 2.357vw, 6.3rem);
+  line-height: clamp(3rem, 2.5286rem + 2.357vw, 6.3rem);
+
+  animation-duration: 22s ;
+  animation-iteration-count: infinite ;
+  animation-name: marquee-content ;
+  animation-timing-function: linear ;
+
+
+}
+.marquee:hover .marquee__item {
+  animation-play-state: paused ;
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee__item { animation: none; }
+}
+@keyframes marquee-content {
+  from {
+    transform: translateX( 0% );
+    -webkit-transform: translateX( 0% );
+    -moz-transform: translateX( 0% );
+    -ms-transform: translateX( 0% );
+    -o-transform: translateX( 0% );
+}
+  to {
+    transform: translateX( -100% );
+    -webkit-transform: translateX( -100% );
+    -moz-transform: translateX( -100% );
+    -ms-transform: translateX( -100% );
+    -o-transform: translateX( -100% );
+}
+}
+article { @apply px-2;
+
+    & h1 { @apply text-[#FF5C00] ; }
+    & h2 { @apply text-[#FF5C00] ; }
+    & h3 { @apply text-[#FF5C00] ; }
+    & h4 { @apply text-[#FF5C00] ; }
+    & h5 { @apply text-[#FF5C00] ; }
+    & h6 { @apply text-[#FF5C00] ; }
+
+    & span { @apply text-[#FF5C00] ; }
+    
+    & svg { @apply text-[#FF5C00] ; }
+}
+a.wc-block-components-button.wp-element-button.wc-block-cart__submit-button.contained { @apply bg-[#FF5C00] hover:bg-[#fcff6c] font-medium text-zinc-900 !important;  }
+
+.wc-block-cart__submit-container { @apply  bg-transparent !important;  }
+
+/* ---- Formularios ---- */
+input {
+  background-color: transparent;
+}
+label {
+  font-family:'IBMPlexMono', monospace;
+}
+.form-label {
+  font-family:'IBMPlexMono', monospace;
+}
+.form-control {
+  font-family:'IBMPlexMono', monospace;
+  min-height: 3rem;
+  background-color: transparent;
+  border-color: #FF5C00;
+}
+.form-select {
+  font-family:'IBMPlexMono', monospace;
+}
+.form-control::placeholder {
+  font-size: 1rem;
+  font-weight: lighter;
+  letter-spacing: 0.11rem;
+  color: #FF5C00;
+}
+
+label.input input { @apply w-52 sm:w-11/12 border-[.18rem] border-[#FF5C00] text-[#FF5C00] text-xl;
+  background-color: transparent;
+}
+
+#closeButton {
+  color: #FF5C00;
+}
+form.searchform-searchform input { @apply w-52 sm:w-11/12 border-[.18rem] border-[#FF5C00] text-[#FF5C00] text-xl;
+  background-color: transparent;
+}
+
+/* ---- Botones ---- */
+.single_add_to_cart_button { @apply  min-w-28 py-3 rounded-sm bg-[#FF5C00]  hover:bg-[#fcff6c] font-monospace font-medium text-zinc-900 !important;  }
+.add_to_cart_button {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  padding-inline-end: 0.5rem;
+  color: #FF5C00;
+}
+.add_to_cart_button:hover {
+  color: #fcff6c;
+}
+button.woocommerce-Button.button { @apply mx-auto mt-2 pb-2 min-w-28 p-2 rounded-sm bg-[#FF5C00] hover:bg-[#fcff6c] text-zinc-900 ; }
+
+button.woocommerce-button.button.woocommerce-form-login__submit { @apply mx-2  min-w-28 p-2 rounded-sm bg-[#FF5C00] hover:bg-[#fcff6c] text-zinc-900 ; }
+
+a.button.add_to_cart_button { @apply  bg-transparent hover:bg-transparent ; }
+/* Tras añadir al carrito */
+a.button.add_to_cart_button.fire.added::after { content: none; }
+.product-collection-archive a.added_to_cart { @apply ml-2 mr-0 self-end ; }
+.fire { @apply  text-[#FF5C00] hover:text-[#fcff6c] ;margin-left: auto; }
+div.wp-block-button.wc-block-grid__product-add-to-cart { text-align: right; }
+
+a.wp-block-button__link.add_to_cart_button.ajax_add_to_cart { @apply mx-auto  mt-2 py-3 min-w-28 p-2 rounded-sm bg-[#FF5C00] hover:bg-[#fcff6c] font-monospace font-medium text-zinc-900; }
+
+a.button.wc-forward { @apply bg-[#FF5C00] hover:bg-[#fcff6c] text-zinc-900 ; }
+article { @apply py-7 ; }
+
+div#reviews { 
+ & input#submit.submit { @apply  py-3 min-w-28 p-2 bg-zinc-200 dark:bg-zinc-600 hover:bg-zinc-300 hover:dark:bg-zinc-700 rounded-sm font-monospace font-medium text-[#FF5C00] hover:text-[#FF5C00] ; }
+}
+/* ---- Aparición al bajar ---- */
+:root {
+  --cr-duration: 700ms;
+  --cr-distance: 32px;
+}
+/* Misma lista que ITEMS; [class~="border-b-2"] evita que @apply copie el bloque */
+.cr :is(main, #colophon, .error-404) :is(h1, h2, h3, h4, h5, h6, p, picture, figure, form, .mark, ul.products > li.product, .woocommerce-product-gallery, .woocommerce-tabs, .woocommerce-breadcrumb, .woocommerce-ordering, nav.woocommerce-pagination, [class~="border-b-2"], .BG-product-img, .navglass,  .product_meta, .woocommerce-product-rating, .site-info, .site-info ~ div, .error-404 > *):not(:is(h1, h2, h3, h4, h5, h6, p, picture, figure, form, .mark, ul.products > li.product, .woocommerce-product-gallery, .woocommerce-tabs, .woocommerce-breadcrumb, .woocommerce-ordering, nav.woocommerce-pagination, [class~="border-b-2"], .BG-product-img, .navglass,  .product_meta, .woocommerce-product-rating, .site-info, .site-info ~ div, .error-404 > *) *):not(#bike-scroll-section *):not(.back_hero *):not(.sr-only):not(.cr-done) {
+  opacity: 0;
+  translate: 0 var(--cr-distance);
+  transition: opacity var(--cr-duration) ease-out, translate var(--cr-duration) ease-out;
+}
+.cr :is(main, #colophon, .error-404) :is(h1, h2, h3, h4, h5, h6, p, picture, figure, form, .mark, ul.products > li.product, .woocommerce-product-gallery, .woocommerce-tabs, .woocommerce-breadcrumb, .woocommerce-ordering, nav.woocommerce-pagination, [class~="border-b-2"], .BG-product-img, .navglass,  .product_meta, .woocommerce-product-rating, .site-info, .site-info ~ div, .error-404 > *):not(:is(h1, h2, h3, h4, h5, h6, p, picture, figure, form, .mark, ul.products > li.product, .woocommerce-product-gallery, .woocommerce-tabs, .woocommerce-breadcrumb, .woocommerce-ordering, nav.woocommerce-pagination, [class~="border-b-2"], .BG-product-img, .navglass,  .product_meta, .woocommerce-product-rating, .site-info, .site-info ~ div, .error-404 > *) *):not(#bike-scroll-section *):not(.back_hero *):not(.sr-only):not(.cr-done).is-visible {
+  opacity: 1;
+  translate: none;
+}

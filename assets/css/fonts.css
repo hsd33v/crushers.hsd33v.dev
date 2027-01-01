@@ -1,0 +1,174 @@
+/* ---- Fuentes ---- */
+@layer base {
+    @font-face {
+      font-family: IBMPlexMono;
+      src: url('/wp-content/themes/crushers/assets/fonts/IBM-Plex-Mono/woff2/IBMPlexMono-Bold.woff2') format('woff2'),
+           url('/wp-content/themes/crushers/assets/fonts/IBM-Plex-Mono/woff/IBMPlexMono-Bold.woff') format('woff');
+      font-weight: 700;
+      font-display: swap;
+    }
+    
+    @font-face {
+      font-family: IBMPlexMono;
+      src: url('/wp-content/themes/crushers/assets/fonts/IBM-Plex-Mono/woff2/IBMPlexMono-SemiBold.woff2') format('woff2'),
+           url('/wp-content/themes/crushers/assets/fonts/IBM-Plex-Mono/woff/IBMPlexMono-SemiBold.woff') format('woff');
+      font-weight: 600;
+      font-display: swap;
+    }
+    
+    @font-face {
+      font-family: IBMPlexMono;
+      src: url('/wp-content/themes/crushers/assets/fonts/IBM-Plex-Mono/woff2/IBMPlexMono-Medium.woff2') format('woff2'),
+           url('/wp-content/themes/crushers/assets/fonts/IBM-Plex-Mono/woff/IBMPlexMono-Medium.woff') format('woff');
+      font-weight: 500;
+      font-display: swap;
+    }
+    
+    @font-face {
+      font-family: IBMPlexMono;
+      src: url('/wp-content/themes/crushers/assets/fonts/IBM-Plex-Mono/woff2/IBMPlexMono-Regular.woff2') format('woff2'),
+           url('/wp-content/themes/crushers/assets/fonts/IBM-Plex-Mono/woff/IBMPlexMono-Regular.woff') format('woff');
+      font-weight: 400;
+      font-display: swap;
+    }
+    
+    @font-face {
+      font-family: IBMPlexMono;
+      src: url('/wp-content/themes/crushers/assets/fonts/IBM-Plex-Mono/woff2/IBMPlexMono-Light.woff2') format('woff2'),
+           url('/wp-content/themes/crushers/assets/fonts/IBM-Plex-Mono/woff/IBMPlexMono-Light.woff') format('woff');
+      font-weight: 300;
+      font-display: swap;
+    }
+    
+}
+/* ---- Títulos ---- */
+h1, .h1 { @apply    text-[#FF5C00] ; font-size: clamp(1.38rem, 2vw + 0.98rem, 3.38rem);  font-weight: 600 ; }
+h1.woocommerce-products-header__title.page-title { @apply m-0  text-[#FF5C00] ;}
+h2 { @apply text-[#FF5C00] ; font-size: clamp(1.7rem, 1.376rem + 1.62vw, 3.3rem);  font-weight: 600; letter-spacing: 0.075rem; }
+/* Título en el listado */
+.woocommerce-loop-product__title {
+  @apply py-4 ;
+  margin: 0 !important; 
+}
+ul.products li.product h2.woocommerce-loop-product__title,
+h2.woocommerce-loop-product__title { 
+  color: rgb(255 92 0 / 1) !important;
+ 
+  
+  font-size: clamp(1.138rem, 0.55vw + 1.027rem, 1.688rem) !important;
+  font-weight: 600 !important;
+  border-bottom-width: 2px !important;
+  border-color: rgb(255 92 0 / 1) !important;
+  margin: 0 !important;
+}
+
+.woocommerce-tabs.wc-tabs-wrapper { @apply text-[#FF5C00] ;
+  & h2 {
+    font-size: 1rem !important;
+  }
+}
+.tabs.wc-tabs {
+  & a {
+    font-size: clamp(0.938rem, 0.188vw + 0.9rem, 1.125rem) !important;
+    line-height: clamp(1.406rem, 0.056vw + 1.395rem, 1.463rem) !important;
+    font-family: 'IBMPlexMono', monospace !important;
+    color: #FF5C00 !important;
+    font-weight: 500 !important;
+  }
+}
+.hero { @apply text-[#FF5C00] ; font-size: clamp(4rem, 18vw + 0.4rem, 22rem); font-weight: 600;  } 
+h3 { @apply text-[#FF5C00] font-semibold; }
+h4, .h4 { @apply  text-[#FF5C00] ; font-size: clamp(0.875rem, 0.125vw + 0.85rem, 1rem); line-height: clamp(1.3rem, -0.012vw + 1.315rem, 1.313rem) ; }
+
+/* ---- Textos ---- */
+p, .p { @apply text-zinc-900 dark:text-zinc-200 ;
+  font-size: clamp(0.875rem, 0.125vw + 0.85rem, 1rem);
+  line-height: clamp(1.3rem, -0.012vw + 1.315rem, 1.313rem);
+  font-weight: 300;
+  & hs {
+    font-size: .33rem;
+  }
+}
+
+h3, .h3 {
+
+  color: #FF5C00;
+  font-size: clamp(3.6rem, 3.36rem + 1.2vw, 4.8rem);
+  font-weight: 500;
+  line-height: 4rem;
+  letter-spacing: 0.22rem;    
+}
+h4, .h4 {
+  color: #FF5C00;
+  font-size: clamp(1.728rem, 1.703rem + 0.123vw, 1.9rem);
+  font-weight: 700;
+  letter-spacing: 0.22rem;
+}
+h5, .h5 {
+  font-size: clamp(2rem, 6.3vw + 0.74rem, 8.3rem);
+  line-height: 8.3rem;
+  font-weight: 600;
+  color: #FF5C00;
+  letter-spacing: 0.22rem;    
+}
+h6, .h6 {
+  color: #3f3f46;
+  font-weight: 500;
+  letter-spacing: 0.22rem;
+  font-size: clamp(3rem, 2.529rem + 2.357vw, 6.3rem);
+  line-height: clamp(3rem, 2.5286rem + 2.357vw, 6.3rem);
+}
+footer, .footer {
+  color: #FF5C00;
+  
+  & p { 
+    font-size: clamp(1.1rem, 1.924vw + 0.715rem, 2.2rem);
+    line-height: clamp(1.65rem, 2.278vw + 1.194rem, 3rem);
+    color: #FF5C00 !important;
+  }
+  & h5 {
+    font-size: clamp(1.5rem, 0.346rem + 5.772vw, 7.2rem);
+    line-height: clamp(1.95rem, 7.504vw + 0.449rem, 8.38rem);
+    letter-spacing: 0.33rem;
+  }
+  & h6 {
+    font-size: clamp(0.87rem, -0.372rem + 6.208vw, 7rem);
+    line-height: clamp(1.305rem, 14.402vw + -2.421rem, 9.1rem);
+      
+      color: #FF5C00;
+  }
+  & a {
+    font-size: .72rem;
+    color: #FF5C00 !important ;
+    line-height: clamp(0.87rem, 0.93vw + 0.684rem, 1.8rem);
+    font-weight: 300;
+  }
+  & span {
+    color: #FF5C00;
+    font-size: clamp(0.87rem, 0.33vw + 0.804rem, 1.2rem);
+    line-height: clamp(0.87rem, 0.93vw + 0.684rem, 1.8rem);
+    font-weight: 300;
+    background-color: transparent;
+  }
+}
+nav { & a { color: #FF5C00 !important; } }
+nav.woocommerce-breadcrumb { margin: 0 !important; height: 1.5rem; color: #FF5C00 !important ; }
+
+.product_title { @apply  text-[#FF5C00] ;
+  font-size: clamp(1.38rem, 0.758vw + 1.228rem, 2.138rem) !important;
+  line-height: clamp(1.7rem, 0.61vw + 1.578rem, 2.31rem) ;
+  font-weight: 600 ;
+}
+
+span.woocommerce-Price-amount.amount { @apply text-[0.83rem] text-zinc-900 dark:text-zinc-200 border-b-2 border-[#FF5C00] pt-1 ;}
+span.price.wc-block-components-product-price { @apply text-[0.83rem] text-zinc-900 dark:text-zinc-200;}
+.woocommerce-Price-currencySymbol { @apply mb-5 text-zinc-900 dark:text-zinc-200 text-[0.83rem]  ;}
+.price { @apply font-medium text-xl text-zinc-900 dark:text-zinc-200 ; }      /* Precio */
+div.wc-block-grid__product-title { @apply  font-normal  text-[#FF5C00] hover:text-[#fcff6c]; 
+  font-family:'IBMPlexMono', monospace;
+  font-size: 1.5rem;
+  line-height: 1.8rem;
+  letter-spacing: 0.11rem;
+  text-align: left;
+}
+.wc-tabs                  { @apply font-monospace ; font-size: clamp(0.938rem, 0.188vw + 0.9rem, 1.125rem); line-height: clamp(1.406rem, 0.056vw + 1.395rem, 1.463rem);  }
