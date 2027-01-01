@@ -6,7 +6,7 @@ Tema de WooCommerce a medida para una tienda de bicis de descenso, con visor 3D 
 
 **Web:** [crushers.hsd33v.dev](https://crushers.hsd33v.dev)
 
-![Visor 3D de la bici](https://hsd33v.dev/assets/img/proyectos/crushers-bici3d-1440.webp)
+![Visor 3D de la bici](docs/crushers-3d-bike.png)
 
 ## Stack
 
